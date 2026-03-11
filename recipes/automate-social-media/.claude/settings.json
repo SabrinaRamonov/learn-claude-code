@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blotato": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@blotato/mcp-server"],
+      "env": {
+        "BLOTATO_API_KEY": "${BLOTATO_API_KEY}"
+      }
+    }
+  }
+}
